@@ -2,7 +2,7 @@
 name: Bianca Sarcani
 image: images/bianca.jpg
 role: datasci
-group: current
+group: alum
 links:
   email: biancasarcani@gmail.com
 ---
