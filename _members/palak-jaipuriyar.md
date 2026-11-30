@@ -2,7 +2,7 @@
 name: Palak Jaipuriyar
 image: images/palak.jpeg
 role: intern
-group: current
+group: alum
 links:
   email: palak.jaipuriyar@gmail.com
 ---
