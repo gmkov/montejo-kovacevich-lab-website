@@ -1,15 +1,15 @@
 - title: Butterfly surveys in the Botanical Garden reveal 80 years of change
+  date: 2026-11-12
   subtitle: MSc project by Karla Flores Vázquez, featured in Uppsala University news
-  group: featured
   image: images/botanical-garden-butterflies.webp
   link: https://www.uu.se/en/news/2026/2026-11-12-butterfly-surveys-in-the-botanical-garden-reveal-80-years-of-change
-  description: Karla Flores Vázquez's MSc project revisits the butterfly surveys that Bertil Kullenberg and his students carried out in Uppsala's Botanical Garden between 1948 and 1996. Comparing new collections with museum specimens and digitised field records, preliminary results show continuous change in the butterfly community over 80 years, including newcomers such as the Map butterfly.
+  description: Karla Flores Vázquez's MSc project revisits the butterfly surveys that Bertil Kullenberg and his students carried out in Uppsala's Botanical Garden between 1948 and 1996.
   tags:
     - outreach
 
 - title: GBIF interactive map
+  date: 2025-04-15
   subtitle: Extract occurences from GBIF, get elevations and make maps
-  group: old
   image: images/gbif.map.png
   link: https://github.com/gmkov/mk-lab-public/tree/main/tutorials/interactive.gbif.map/
   description: Extract occurences from GBIF and make an interactive and pretty plot. It can include photo thumbnails or any data you wish to add. Project started by Edgar Signe (intern Brest University, France) 
@@ -18,8 +18,8 @@
     - tutorial
 
 - title: SciLifeLab collabrative SFO funding 
+  date: 2026-01-22
   subtitle: 1 million KR for M-K lab
-  group: old
   image: images/kullenberg.jpeg
   link: https://www.uu.se/evolutionsmuseet
   description: We were awarded generous funding to develop upscaled museomic DNA and library prep methods to study genomic timeseries from historical samples. We will focus in Uppsala's Evolutionsmuseet, which harbours collections from Professor Kullenberg and his students since the 1940s. In collaboration with co-PI Tobias Andermann (IOB), we will study biodiversity changes in Uppsala through the last century.
@@ -27,8 +27,8 @@
     - funding
 
 - title: Vinnova Innovation Planning project
+  date: 2026-01-22
   subtitle: 1 million KR for Linneaus 2.0 consortia (10% M-K lab)
-  group: old
   image: images/museum.butterflies.jpeg
   link: https://www.scilifelab.se/news/using-natural-history-collections-for-research-innovation/
   description: We have received funding as a consortia of flagship projects with the aim to create a cluster of excellence to make Sweden a world-leader in using museum collections the centre of innovation and research.
@@ -36,34 +36,15 @@
     - funding
 
 - title: Sven and Lily Lawskis Fellowship in genetics for Will Rosenthal
-  group: featured
+  date: 2026-06-06
   image: images/sven-Lawski.jpg
   description: Incoming postdoc Will Rosenthal (PhD at University of Wyoming) has received a two year fellowship to study repeated, rapid evolution in biocontrol and pests. 
   tags:
     - funding
 
 - title: Wenner-Gren fellowship for Edd Page
-  group: featured
+  date: 2026-06-06
   image: images/wenner-gren-logo.png
   description: Incoming postdoc Edd Page (PhD at University of York) has received a two year fellowship to study thermal adaptation in Euphydryas butterflies. 
   tags:
     - funding
-
-- title: Cool Web App
-  subtitle: a subtitle
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
-  tags:
-    - software
-
-
-- title: Cool Web Server
-  subtitle: a subtitle
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
-  tags:
-    - software
