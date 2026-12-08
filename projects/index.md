@@ -9,7 +9,7 @@ nav:
 
 We combine environmental, ecological and genomic tools. Here are some of our current projects, publications, tutorials or field reports.
 
-{% include tags.html tags="project, publication, tutorial, dataset, field" %}
+{% include tags.html tags="project, publication, tutorial, dataset, field, outreach" %}
 
 {% include search-info.html %}
 
