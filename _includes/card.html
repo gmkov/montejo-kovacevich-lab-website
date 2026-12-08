@@ -35,10 +35,14 @@
     {% endif %}
 
     {% if include.description %}
-      <p>
+      <p class="card-description">
         {{ include.description | markdownify | remove: "<p>" | remove: "</p>" }}
       </p>
     {% endif %}
+
+    <button class="card-more" type="button" aria-expanded="false" hidden>
+      Read more
+    </button>
 
     {% if include.tags or include.repo %}
       {% include tags.html tags=include.tags repo=include.repo %}
