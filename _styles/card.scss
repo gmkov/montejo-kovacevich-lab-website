@@ -123,3 +123,16 @@
   display: block;
   overflow: visible;
 }
+
+// two cards side by side, shrinking on narrower screens; one per row on phones
+.card:not([data-style="small"]) {
+  width: min(350px, calc(50% - 20px - 20px - 5px));
+  max-width: none;
+}
+
+@media (max-width: 600px) {
+  .card:not([data-style="small"]) {
+    width: calc(100% - 20px - 20px);
+    max-width: 350px;
+  }
+}
