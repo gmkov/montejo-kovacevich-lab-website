@@ -4,5 +4,7 @@
 #
 # - id: doi:10.1234/example
 #
-# Keep the empty list below so the file is valid when there are no entries.
-[]
+# An entry can also correct a paper that comes from ORCID: give its id plus
+# only the fields to change. If you remove every entry, put [] back.
+- id: doi:10.32942/x2hh5b
+  publisher: EcoEvoRxiv
