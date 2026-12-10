@@ -4,14 +4,5 @@
 #
 # - id: doi:10.1234/example
 #
-# If you remove every entry, put [] back so the file stays valid.
-- title: What, if anything, can studies of adaptation to altitude reveal about responses to climate change?
-  authors:
-    - Sara Sorkhabi
-    - Gabriela Montejo-Kovacevich
-    - Marianne Elias
-    - Chris David Jiggins
-    - Henry Lewis North
-  publisher: EcoEvoRxiv
-  date: 2026-09-30
-  link: https://ecoevorxiv.org/repository/view/15289/
+# Keep the empty list below so the file is valid when there are no entries.
+[]
